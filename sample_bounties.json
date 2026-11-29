@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Agent payment reconciliation",
+    "track": "AI safety",
+    "reward": "$5,000 sample",
+    "deadline": "2027-01-15",
+    "proof": "Runnable tests and incident trace",
+    "sample": true
+  }
+]
