@@ -1,8 +1,18 @@
 # BountyHub
 
-A static, transparent prototype for comparing technical bounties without fabricating live listings.
+A static, transparent prototype for comparing technical bounties by evidence required, deadline and reward.
 
-Open `docs/index.html` directly or serve with `python3 -m http.server --directory docs 8000`. The bundled entries are explicitly marked sample data. Search, filters, deadline states and JSON export run entirely in the browser. No login, submissions or payments are implemented.
+**Live site:** https://agentzeta.github.io/bountyhub/
+
+The bundled entries are explicitly marked sample data. Search, filters, deadline states and JSON export run entirely in the browser. No login, submissions, escrow or payments are implemented.
+
+## Run locally
+
+Open `docs/index.html` directly or run:
+
+```bash
+python3 -m http.server --directory docs 8000
+```
 
 ## Verification
 
@@ -10,4 +20,4 @@ Open `docs/index.html` directly or serve with `python3 -m http.server --director
 
 ## Publishing
 
-The Pages workflow deploys `docs/`. Repository settings must permit GitHub Actions as the Pages source.
+The Pages workflow deploys `docs/` and requests Pages enablement through GitHub Actions.
