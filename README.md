@@ -59,4 +59,4 @@ A new listing should cite the organiser's official page and include the observat
 
 ## Contact
 
-Arifa Khan · frontierstack@proton.me
+frontierstack@proton.me
